@@ -1,0 +1,13 @@
+[project]
+name = "agentic-world"
+version = "0.1.0"
+description = "Distributed AutoGen agentic world — Creator spawns agents that generate business ideas"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "autogen-agentchat>=0.4.9.2",
+    "autogen-ext[grpc,openai]>=0.4.9.2",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+package = false
